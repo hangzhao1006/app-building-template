@@ -4,7 +4,7 @@ import { useState } from 'react'
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { Home, Menu, X } from 'lucide-react';
+import { Home, Menu, X, BarChart3 } from 'lucide-react';
 import ThemeToggle from './ThemeToggle';
 
 export default function Header() {
@@ -14,9 +14,8 @@ export default function Header() {
 
     // Add your navigation items here
     const navItems = [
-        { name: 'Home', path: '/', icon: <Home className="h-5 w-5" /> }
-        // Add more navigation items as needed
-        // Example: { name: 'About', path: '/about', icon: <Info className="h-5 w-5" /> }
+        { name: 'Home', path: '/', icon: <Home className="h-5 w-5" /> },
+        { name: 'Portfolio Dashboard', path: '/plots', icon: <BarChart3 className="h-5 w-5" /> }
     ];
 
     // UI View
@@ -33,7 +32,7 @@ export default function Header() {
                                 height={32}
                                 className="w-8 h-8"
                             />
-                            <h1 className="text-xl font-bold">Your App Name</h1>
+                            <h1 className="text-xl font-bold">StockAnalyzer Pro</h1>
                         </Link>
 
                         <nav className="nav-desktop">

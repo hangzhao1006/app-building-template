@@ -1,7 +1,11 @@
-/* Modern Minimalist Design System */
+/* StockAnalyzer Pro - Sunset Theme Design System */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@600;700;900&display=swap');
 
 @layer base {
     html {
@@ -16,96 +20,97 @@
 
     h1, h2, h3, h4, h5, h6 {
         @apply font-semibold tracking-tight;
+        font-family: 'Roboto', sans-serif;
     }
 
-    /* Neutral Design Tokens - Light Mode */
+    /* Sunset Theme - Light Mode */
     :root {
-        /* Neutral palette - crisp and clean */
-        --background: 0 0% 100%;
-        --foreground: 222 47% 11%;
+        /* Warm sunset palette */
+        --background: 30 40% 98%;
+        --foreground: 20 20% 15%;
 
-        /* Card system */
+        /* Card system with warm tones */
         --card: 0 0% 100%;
-        --card-foreground: 222 47% 11%;
+        --card-foreground: 20 20% 15%;
 
         /* Muted backgrounds */
-        --muted: 210 40% 96%;
-        --muted-foreground: 215 16% 47%;
+        --muted: 30 30% 94%;
+        --muted-foreground: 25 15% 45%;
 
-        /* Borders - subtle but visible */
-        --border: 214 32% 91%;
-        --input: 214 32% 91%;
+        /* Borders - warm subtle */
+        --border: 30 25% 88%;
+        --input: 30 25% 88%;
 
-        /* Primary accent - neutral blue */
-        --primary: 221 83% 53%;
+        /* Primary accent - warm orange/coral */
+        --primary: 15 85% 58%;
         --primary-foreground: 0 0% 100%;
 
-        /* Secondary - neutral */
-        --secondary: 210 40% 96%;
-        --secondary-foreground: 222 47% 11%;
+        /* Secondary - sunset pink */
+        --secondary: 340 75% 92%;
+        --secondary-foreground: 340 55% 30%;
 
-        /* Accent - subtle highlight */
-        --accent: 210 40% 96%;
-        --accent-foreground: 222 47% 11%;
+        /* Accent - warm peach */
+        --accent: 25 80% 90%;
+        --accent-foreground: 20 20% 15%;
 
         /* Destructive */
         --destructive: 0 84% 60%;
         --destructive-foreground: 0 0% 98%;
 
         /* Focus ring */
-        --ring: 221 83% 53%;
+        --ring: 15 85% 58%;
 
         /* Popover */
         --popover: 0 0% 100%;
-        --popover-foreground: 222 47% 11%;
+        --popover-foreground: 20 20% 15%;
 
-        /* Chart colors */
-        --chart-1: 221 83% 53%;
-        --chart-2: 173 58% 39%;
-        --chart-3: 197 37% 24%;
-        --chart-4: 43 74% 66%;
-        --chart-5: 27 87% 67%;
+        /* Chart colors - sunset palette */
+        --chart-1: 15 85% 58%;
+        --chart-2: 340 75% 60%;
+        --chart-3: 45 90% 60%;
+        --chart-4: 280 65% 60%;
+        --chart-5: 200 70% 55%;
 
         /* Border radius */
         --radius: 0.5rem;
     }
 
-    /* Dark Mode - Modern and sophisticated */
+    /* Dark Mode - Sunset at dusk */
     .dark {
-        --background: 222 47% 11%;
-        --foreground: 210 40% 98%;
+        --background: 20 25% 10%;
+        --foreground: 30 20% 95%;
 
-        --card: 222 47% 11%;
-        --card-foreground: 210 40% 98%;
+        --card: 20 20% 13%;
+        --card-foreground: 30 20% 95%;
 
-        --muted: 217 33% 17%;
-        --muted-foreground: 215 20% 65%;
+        --muted: 20 20% 18%;
+        --muted-foreground: 25 15% 60%;
 
-        --border: 217 33% 17%;
-        --input: 217 33% 17%;
+        --border: 20 20% 22%;
+        --input: 20 20% 22%;
 
-        --primary: 217 91% 60%;
+        --primary: 15 85% 58%;
         --primary-foreground: 0 0% 100%;
 
-        --secondary: 217 33% 17%;
-        --secondary-foreground: 210 40% 98%;
+        --secondary: 340 45% 25%;
+        --secondary-foreground: 340 75% 92%;
 
-        --accent: 217 33% 17%;
-        --accent-foreground: 210 40% 98%;
+        --accent: 20 30% 20%;
+        --accent-foreground: 30 20% 95%;
 
-        --destructive: 0 63% 31%;
-        --destructive-foreground: 210 40% 98%;
+        --destructive: 0 63% 45%;
+        --destructive-foreground: 30 20% 95%;
 
-        --ring: 217 91% 60%;
+        --ring: 15 85% 58%;
 
-        --popover: 222 47% 11%;
-        --popover-foreground: 210 40% 98%;
+        --popover: 20 25% 10%;
+        --popover-foreground: 30 20% 95%;
 
-        --chart-1: 217 91% 60%;
-        --chart-2: 160 60% 45%;
-        --chart-3: 30 80% 55%;
+        --chart-1: 15 85% 58%;
+        --chart-2: 340 75% 60%;
+        --chart-3: 45 90% 60%;
         --chart-4: 280 65% 60%;
-        --chart-5: 340 75% 55%;
+        --chart-5: 200 70% 55%;
     }
 }
 
