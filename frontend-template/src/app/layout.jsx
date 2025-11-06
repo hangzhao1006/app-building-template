@@ -4,8 +4,8 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 
 export const metadata = {
-    title: 'Your App Name',
-    description: 'A minimal starter template for your next project',
+    title: 'StockAnalyzer Pro - Professional Market Intelligence',
+    description: 'A comprehensive stock market analysis platform with real-time charts and technical indicators',
 }
 
 export default function RootLayout({ children }) {
